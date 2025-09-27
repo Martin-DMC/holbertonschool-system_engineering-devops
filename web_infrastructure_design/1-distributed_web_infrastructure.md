@@ -6,6 +6,8 @@ This document describes the web infrastructure architecture for ```www.foobar.co
 
 ![Distributed web infrastructure ](../images/task-1.png)
 
+#### explanation of the illustration
+
 This diagram illustrates the layout of the key components: the load balancer (HAProxy) and two servers (```Server 1``` and ```Server 2```) containing the necessary elements (```Web Server```, ```App Server```, ```Code``` and ```Database```). This diagram represents the round-robin algorithm in the load balancer, and the response method used in this diagram is DSR.
 
 
